@@ -1,0 +1,72 @@
+==========================================
+     Starting Food App (Headless Web Server)
+==========================================
+
+Setting "enable-web" value to "true".
+
+You may need to restart any open editors for them to read new settings.
+
+[1/2] Getting dependencies...
+Resolving dependencies...
+Downloading packages...
+  characters 1.4.0 (1.4.1 available)
+  flutter_lints 2.0.3 (6.0.0 available)
+  google_fonts 6.3.3 (8.0.1 available)
+  lints 2.1.1 (6.1.0 available)
+  matcher 0.12.17 (0.12.18 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.1 available)
+  test_api 0.7.7 (0.7.9 available)
+Got dependencies!
+8 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+
+[2/2] Launching Web Server...
+Ricevied URL will be printed below.
+Launching lib\main.dart on Web Server in debug mode...
+: ProcessException: The system cannot find the file specified (at ../../runtime/bin/process_win.cc:556)
+  Command: D:\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe D:\flutter\bin\cache\dart-sdk\bin\snapshots\gen_kernel_aot.dart.snapshot --platform=D:\flutter\bin\cache\dart-sdk\lib\_internal\vm_platform_product.dill -Ddart.vm.product=true --packages=d:\food-order_app\food_ordering_app\.dart_tool\package_config.json --depfile=D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill.d --output=d:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill --invocation-modes=compile --verbosity=all c:\users\gaban\appdata\local\pub\cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart
+
+ProcessException: The system cannot find the file specified (at ../../runtime/bin/process_win.cc:556)
+  Command: D:\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe D:\flutter\bin\cache\dart-sdk\bin\snapshots\gen_kernel_aot.dart.snapshot --platform=D:\flutter\bin\cache\dart-sdk\lib\_internal\vm_platform_product.dill -Ddart.vm.product=true --packages=d:\food-order_app\food_ordering_app\.dart_tool\package_config.json --depfile=D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill.d --output=d:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill --invocation-modes=compile --verbosity=all c:\users\gaban\appdata\local\pub\cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart
+
+: Building native assets for package:objective_c failed.
+Compilation of hook returned with exit code: 254.
+To reproduce run:
+D:\flutter\bin\cache\dart-sdk\bin\dart compile kernel --packages=D:\food-order_app\food_ordering_app\.dart_tool\package_config.json --output=D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill --depfile=D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill.d C:\Users\gaban\AppData\Local\Pub\Cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart
+stderr:
+ProcessException: The system cannot find the file specified (at ../../runtime/bin/process_win.cc:556)
+  Command: D:\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe D:\flutter\bin\cache\dart-sdk\bin\snapshots\gen_kernel_aot.dart.snapshot --platform=D:\flutter\bin\cache\dart-sdk\lib\_internal\vm_platform_product.dill -Ddart.vm.product=true --packages=d:\food-order_app\food_ordering_app\.dart_tool\package_config.json --depfile=D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill.d --output=d:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill --invocation-modes=compile --verbosity=all c:\users\gaban\appdata\local\pub\cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart
+
+stdout:
+Compiling C:\Users\gaban\AppData\Local\Pub\Cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart to kernel file D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill.
+
+
+Building native assets for package:objective_c failed.
+Compilation of hook returned with exit code: 254.
+To reproduce run:
+D:\flutter\bin\cache\dart-sdk\bin\dart compile kernel --packages=D:\food-order_app\food_ordering_app\.dart_tool\package_config.json --output=D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill --depfile=D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill.d C:\Users\gaban\AppData\Local\Pub\Cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart
+stderr:
+ProcessException: The system cannot find the file specified (at ../../runtime/bin/process_win.cc:556)
+  Command: D:\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe D:\flutter\bin\cache\dart-sdk\bin\snapshots\gen_kernel_aot.dart.snapshot --platform=D:\flutter\bin\cache\dart-sdk\lib\_internal\vm_platform_product.dill -Ddart.vm.product=true --packages=d:\food-order_app\food_ordering_app\.dart_tool\package_config.json --depfile=D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill.d --output=d:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill --invocation-modes=compile --verbosity=all c:\users\gaban\appdata\local\pub\cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart
+
+stdout:
+Compiling C:\Users\gaban\AppData\Local\Pub\Cache\hosted\pub.dev\objective_c-9.3.0\hook\build.dart to kernel file D:\food-order_app\food_ordering_app\.dart_tool\hooks_runner\objective_c\337ce265dcc475d72fd7c043591321ec\hook.dill.
+
+
+Error: Building native assets failed. See the logs for more details.
+Waiting for connection from debug service on Web Server...      
+
+Oops; flutter has exited unexpectedly: "ProcessException: Failed to find "D:\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe" in the search path.
+  Command: D:\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe ".
+A crash report has been written to D:\food-order_app\food_ordering_app\flutter_06.log
+This crash may already be reported. Check GitHub for similar crashes.
+https://github.com/flutter/flutter/issues?q=is%3Aissue+ProcessException%3A+Failed+to+find+%22D%3A%5Cflutter%5Cbin%5Ccache%5Cdart-sdk%5Cbin%5Cdartaotruntime.exe%22+in+the+search+path.%0A++Command%3A+D%3A%5Cflutter%5Cbin%5Ccache%5Cdart-sdk%5Cbin%5Cdartaotruntime.exe+
+
+To report your crash to the Flutter team, first read the guide to filing a bug.
+https://flutter.dev/to/report-bugs
+
+Create a new GitHub issue by pasting this link into your browser and completing the issue template. Thank you!
+https://github.com/flutter/flutter/issues/new?title=%5Btool_crash%5D+ProcessException%3A+Failed+to+find+%22D%3A%5Cflutter%5Cbin%5Ccache%5Cdart-sdk%5Cbin%5Cdartaotruntime.exe%22+in+the+search+path.+Command%3A+D%3A%5Cflutter%5Cbin%5Ccache%5Cdart-sdk%5Cbin%5Cdartaotruntime.exe%2C+OS+error+code%3A+0&body=%23%23+Command%0A%60%60%60sh%0Aflutter+run+-d+web-server+--web-port%3D8080+--web-hostname%3D0.0.0.0%0A%60%60%60%0A%0A%23%23+Steps+to+Reproduce%0A1.+...%0A2.+...%0A3.+...%0A%0A%23%23+Logs%0AProcessException%3A+Failed+to+find+%22D%3A%5Cflutter%5Cbin%5Ccache%5Cdart-sdk%5Cbin%5Cdartaotruntime.exe%22+in+the+search+path.+Command%3A+D%3A%5Cflutter%5Cbin%5Ccache%5Cdart-sdk%5Cbin%5Cdartaotruntime.exe%2C+OS+error+code%3A+0%0A%60%60%60console%0A%230++++++LocalProcessManager.start+%28package%3Aprocess%2Fsrc%2Finterface%2Flocal_process_manager.dart%3A56%3A7%29%0A%231++++++ErrorHandlingProcessManager.start.%3Canonymous+closure%3E+%28package%3Aflutter_tools%2Fsrc%2Fbase%2Ferror_handling_io.dart%3A654%3A26%29%0A%232++++++_run+%28package%3Aflutter_tools%2Fsrc%2Fbase%2Ferror_handling_io.dart%3A514%3A20%29%0A%233++++++ErrorHandlingProcessManager.start+%28package%3Aflutter_tools%2Fsrc%2Fbase%2Ferror_handling_io.dart%3A652%3A12%29%0A%234++++++DefaultResidentCompiler._compile+%28package%3Aflutter_tools%2Fsrc%2Fcompile.dart%3A889%3A37%29%0A%235++++++DefaultResidentCompiler._recompile+%28package%3Aflutter_tools%2Fsrc%2Fcompile.dart%3A762%3A14%29%0A%236++++++_RecompileRequest._run+%28package%3Aflutter_tools%2Fsrc%2Fcompile.dart%3A427%3A84%29%0A%237++++++_CompilationRequest.run+%28package%3Aflutter_tools%2Fsrc%2Fcompile.dart%3A400%3A30%29%0A%238++++++DefaultResidentCompiler._handleCompilationRequest+%28package%3Aflutter_tools%2Fsrc%2Fcompile.dart%3A813%3A23%29%0A%239++++++_rootRunUnary+%28dart%3Aasync%2Fzone.dart%3A1538%3A47%29%0A%2310+++++_CustomZone.runUnary+%28dart%3Aasync%2Fzone.dart%3A1429%3A19%29%0A%2311+++++_CustomZone.runUnaryGuarded+%28dart%3Aasync%2Fzone.dart%3A1329%3A7%29%0A%2312+++++_BufferingStreamSubscription._sendData+%28dart%3Aasync%2Fstream_impl.dart%3A381%3A11%29%0A%2313+++++_DelayedData.perform+%28dart%3Aasync%2Fstream_impl.dart%3A573%3A14%29%0A%2314+++++_PendingEvents.handleNext+%28dart%3Aasync%2Fstream_impl.dart%3A678%3A11%29%0A%2315+++++_PendingEvents.schedule.%3Canonymous+closure%3E+%28dart%3Aasync%2Fstream_impl.dart%3A649%3A7%29%0A%2316+++++_rootRun+%28dart%3Aasync%2Fzone.dart%3A1517%3A47%29%0A%2317+++++_CustomZone.run+%28dart%3Aasync%2Fzone.dart%3A1422%3A19%29%0A%2318+++++_CustomZone.runGuarded+%28dart%3Aasync%2Fzone.dart%3A1321%3A7%29%0A%2319+++++_CustomZone.bindCallbackGuarded.%3Canonymous+closure%3E+%28dart%3Aasync%2Fzone.dart%3A1362%3A23%29%0A%2320+++++_rootRun+%28dart%3Aasync%2Fzone.dart%3A1525%3A13%29%0A%2321+++++_CustomZone.run+%28dart%3Aasync%2Fzone.dart%3A1422%3A19%29%0A%2322+++++_CustomZone.runGuarded+%28dart%3Aasync%2Fzone.dart%3A1321%3A7%29%0A%2323+++++_CustomZone.bindCallbackGuarded.%3Canonymous+closure%3E+%28dart%3Aasync%2Fzone.dart%3A1362%3A23%29%0A%2324+++++_microtaskLoop+%28dart%3Aasync%2Fschedule_microtask.dart%3A40%3A35%29%0A%60%60%60%0A%60%60%60console%0A%5B%E2%9C%93%5D+Flutter+%28Channel+stable%2C+3.38.9%2C+on+Microsoft+Windows+%5BVersion+10.0.26200.7623%5D%2C+locale+en-IN%29+%5B130ms%5D%0A++++%E2%80%A2+Flutter+version+3.38.9+on+channel+stable+at+D%3A%5Cflutter%0A++++%E2%80%A2+Upstream+repository+https%3A%2F%2Fgithub.com%2Fflutter%2Fflutter.git%0A++++%E2%80%A2+Framework+revision+67323de285+%283+weeks+ago%29%2C+2026-01-28+13%3A43%3A12+-0800%0A++++%E2%80%A2+Engine+revision+587c18f873%0A++++%E2%80%A2+Dart+version+3.10.8%0A++++%E2%80%A2+DevTools+version+2.51.1%0A++++%E2%80%A2+Feature+flags%3A+enable-web%2C+enable-linux-desktop%2C+enable-macos-desktop%2C+enable-windows-desktop%2C+enable-android%2C+enable-ios%2C+cli-animations%2C+enable-native-assets%2C+omit-legacy-version-file%2C+enable-lldb-debugging%0A%0A%5B%E2%9C%93%5D+Windows+Version+%28Windows+11+or+higher%2C+25H2%2C+2009%29+%5B569ms%5D%0A%0A%5B%E2%9C%93%5D+Android+toolchain+-+develop+for+Android+devices+%28Android+SDK+version+36.1.0%29+%5B1%2C577ms%5D%0A++++%E2%80%A2+Android+SDK+at+C%3A%5CUsers%5Cgaban%5CAppData%5CLocal%5CAndroid%5Csdk%0A++++%E2%80%A2+Emulator+version+36.4.9.0+%28build_id+14788078%29+%28CL%3AN%2FA%29%0A++++%E2%80%A2+Platform+android-36-ext19%2C+build-tools+36.1.0%0A++++%E2%80%A2+Java+binary+at%3A+C%3A%5CProgram+Files%5CAndroid%5CAndroid+Studio%5Cjbr%5Cbin%5Cjava%0A++++++This+is+the+JDK+bundled+with+the+latest+Android+Studio+installation+on+this+machine.%0A++++++To+manually+set+the+JDK+path%2C+use%3A+%60flutter+config+--jdk-dir%3D%22path%2Fto%2Fjdk%22%60.%0A++++%E2%80%A2+Java+version+OpenJDK+Runtime+Environment+%28build+21.0.8%2B-14196175-b1038.72%29%0D%0A++++%E2%80%A2+All+Android+licenses+accepted.%0A%0A%5B%E2%9C%93%5D+Chrome+-+develop+for+the+web+%5B6ms%5D%0A++++%E2%80%A2+Chrome+at+C%3A%5CProgram+Files%5CGoogle%5CChrome%5CApplication%5Cchrome.exe%0A%0A%5B%E2%9C%97%5D+Visual+Studio+-+develop+Windows+apps+%5B5ms%5D%0A++++%E2%9C%97+Visual+Studio+not+installed%3B+this+is+necessary+to+develop+Windows+apps.%0A++++++Download+at+https%3A%2F%2Fvisualstudio.microsoft.com%2Fdownloads%2F.%0A++++++Please+install+the+%22Desktop+development+with+C%2B%2B%22+workload%2C+including+all+of+its+default+components%0A%0A%5B%E2%9C%93%5D+Connected+device+%284+available%29+%5B114ms%5D%0A++++%E2%80%A2+Windows+%28desktop%29+%E2%80%A2+windows++++%E2%80%A2+windows-x64++++%E2%80%A2+Microsoft+Windows+%5BVersion+10.0.26200.7623%5D%0A++++%E2%80%A2+Web+Server+%28web%29++%E2%80%A2+web-server+%E2%80%A2+web-javascript+%E2%80%A2+Flutter+Tools%0A++++%E2%80%A2+Chrome+%28web%29++++++%E2%80%A2+chrome+++++%E2%80%A2+web-javascript+%E2%80%A2+Google+Chrome+144.0.7559.133%0A++++%E2%80%A2+Edge+%28web%29++++++++%E2%80%A2+edge+++++++%E2%80%A2+web-javascript+%E2%80%A2+Microsoft+Edge+145.0.3800.58%0A%0A%5B%E2%9C%93%5D+Network+resources+%5B1%2C139ms%5D%0A++++%E2%80%A2+All+expected+network+resources+are+available.%0A%0A%21+Doctor+found+issues+in+1+category.%0A%0A%60%60%60%0A%0A%23%23+Flutter+Application+Metadata%0A%2A%2AType%2A%2A%3A+app%0A%2A%2AVersion%2A%2A%3A+1.0.0%2B1%0A%2A%2AMaterial%2A%2A%3A+true%0A%2A%2AAndroid+X%2A%2A%3A+false%0A%2A%2AModule%2A%2A%3A+false%0A%2A%2APlugin%2A%2A%3A+false%0A%2A%2AAndroid+package%2A%2A%3A+null%0A%2A%2AiOS+bundle+identifier%2A%2A%3A+null%0A%2A%2ACreation+channel%2A%2A%3A+stable%0A%2A%2ACreation+framework+version%2A%2A%3A+67323de285b00232883f53b84095eb72be97d35c%0A%23%23%23+Plugins%0Apath_provider_foundation-2.6.0%0Apath_provider_android-2.2.22%0Apath_provider_linux-2.2.1%0Apath_provider_windows-2.3.0%0A%0A&labels=tool%2Csevere%3A+crash
+
+Press any key to continue . . . 
